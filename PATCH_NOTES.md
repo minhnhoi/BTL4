@@ -24,3 +24,29 @@ Bản này giữ lại giao diện và phần lớn flow cũ, nhưng vá các đ
 
 ## Lưu ý
 - Nếu bạn có các asset như `intro.mp4`, `logo (1).png` thì đặt trong `public/`.
+
+@"
+node_modules/
+.env
+.env.*
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+"@ | Set-Content .gitignore
+
+git config --global user.name "minhnhoi"
+git config --global user.email "minhnhoi2804@gmail.com"
+
+git init
+git branch -M main
+
+git remote remove origin 2>$null
+git remote add origin https://github.com/minhnhoi/BTL4.git
+
+git add .
+git status
+git commit -m "first commit"
+git push -u origin main
